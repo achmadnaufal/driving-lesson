@@ -1,0 +1,10 @@
+{
+  "name": "driving-lesson",
+  "version": "0.1.0",
+  "description": "2D top-down driving simulator with realistic 900° steering wheel",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "python3 -m http.server 5173"
+  }
+}

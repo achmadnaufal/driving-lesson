@@ -1,0 +1,25 @@
+export const COLORS = {
+  asphalt: 0x1a1d22,
+  asphaltLight: 0x22262d,
+  laneLine: 0xf2eccd,
+  curb: 0xc9d1d9,
+  wallStroke: 0xff5d5d,
+  wallShadow: 0x2a0e0e,
+  carBody: 0xe6edf3,
+  carBodyDim: 0x8b95a3,
+  carWindow: 0x7fb7ff,
+  headlight: 0xfff1a8,
+  taillight: 0xff6b6b,
+  parkingDash: 0x9bd17a,
+  parkingFill: 0x9bd17a,
+  hudLine: 0xffffff,
+  hudPanel: 0x1a1f26,
+  hudDim: 0x4a525c,
+  accent: 0x6cf0ff,
+  success: 0x7bd88f,
+  warning: 0xffb86b,
+  danger: 0xff5d5d,
+  textMuted: 0x8b95a3,
+};
+
+export const HEX = (n) => '#' + n.toString(16).padStart(6, '0');
